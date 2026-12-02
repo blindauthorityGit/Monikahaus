@@ -71,12 +71,10 @@ const OnBoardModal = ({ onClose, children, isOpen }) => {
                     // animate={animationProps.animate}
                     // exit={animationProps.exit}
                     transition={{ duration: 2.6 }}
-                    className="z-[60] left-0 right-0 top-0  m-auto modal-container ONBOARDING   w-[90%]  min-h-[95%] sm:bottom-0 sm:h-[80%] lg:w-[50%] xl:w-[40%]  p-4 xl:p-12 "
+                    className="modal-container ONBOARDING fixed inset-0 z-[60] m-auto flex h-[95%] max-h-[95svh] w-[90%] min-w-0 flex-col pt-14 lg:w-[50%] xl:w-[40%] xl:pt-20"
                     style={{
                         background: "#fff",
                         borderRadius: "8px",
-
-                        position: "absolute",
                     }}
                 >
                     {/* Your modal content goes here */}
