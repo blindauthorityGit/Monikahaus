@@ -22,8 +22,8 @@ const Step1 = ({ onNext }) => {
                     bedarfsorientierte und passgenaue Unterstützung. „Schritt für Schritt &mdash; Hand in Hand“ auf der
                     Grundlage einer vertrauensvollen Beziehung begleiten wir Familien in ihrem Leben. Unser Angebot
                     reicht von Schwangerschaftsberatung und Frühen Hilfen über Kita, stationäre Wohngruppen und
-                    teilstationäre Tagesgruppen für Kinder und Jugendliche bis hin zu Ambulanten Hilfen,
-                    Monikahausschule und Erweiterten Schulischen Betreuung.
+                    teilstationäre Tagesgruppen für Kinder und Jugendliche bis hin zu Ambulanten Hilfen und zur
+                    Erweiterten Schulischen Betreuung.
                 </P>
                 <div className="mb-4 xl:mb-66"></div>
                 <P klasse="font-semibold">
