@@ -35,7 +35,7 @@ const Step3 = ({ onNext }) => {
                 <P>
                     <strong>
                         {" "}
-                        Jede Spende geht direkt an das Familienzentrum Monikahaus, das von Sozialdienst katholischer
+                        Jede Spende geht direkt an das Familienzentrum Monikahaus, das vom Sozialdienst katholischer
                         Frauen e.V., Ortsverein Frankfurt, getragen wird.
                     </strong>{" "}
                     <br />
